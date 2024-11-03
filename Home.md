@@ -1,4 +1,7 @@
 # Document Management & Summarization Platform
+<img width="1052" alt="image" src="https://github.com/user-attachments/assets/7d08d715-fb04-44e6-9d35-852235de4055">
+
+
 ## Software Requirements Document
 ### Version 1.0 - November 2024
 
