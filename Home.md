@@ -3,6 +3,8 @@
 
 
 ## Software Requirements Document
+This document is normally owned by a Tech Lead (TL) and Engineering Manager (EM) in partnership with a Product Manager (PM) and a Data Scientist (DS). Also see the [PM artifact around Product Market Fit here](https://github.com/opportunity-hack/document-compass/wiki/%5BPM%5D-Product-Market-Fit)
+
 ### Version 1.0 - November 2024
 
 ## 1. Problem Statement
